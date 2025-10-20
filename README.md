@@ -49,4 +49,5 @@ A full-stack MERN-like web application for managing property rentals, built with
 ### Installation
 
 1. **Clone the repository**
+2. **start**
 # Rentify
